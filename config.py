@@ -93,7 +93,7 @@ TRAINING_STAGES = {
         "lambda_out": 1.0,
         "lambda_feat": 0.5,
         "learning_rate": 1e-5,
-        "num_epochs": 5,
+        "num_epochs": 50,
         "num_double_align": 2,
         "num_single_align": 3,
         "description": "核心蒸馏阶段，从教师模型学习"
